@@ -1,4 +1,4 @@
-# Linux/Unix
+## Linux/Unix
 ### 1. Install Dependencies
 Dependencies: 
 - OpenCV - Currently 2.4.x, soon to be 3.0
@@ -39,6 +39,6 @@ Running tests
 make test
 ```
 
-# Windows
+## Windows
 TODO: 
 
