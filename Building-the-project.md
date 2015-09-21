@@ -11,9 +11,12 @@ git clone https://github.com/UWARG/computer-vision.git
 ```
 
 ### 3. Configure the project with CMake  
+It is recommended to build from a separate directory to keep the source tree clean
 ```bash 
-cd computer vision  
-cmake .
+cd computer vision 
+mkdir build
+cd build
+cmake ..
 ```
 
 ### 4. Build
