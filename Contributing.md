@@ -3,7 +3,7 @@
 2. [Contributing to Master Repository](#contributing_to_master)
 3. [Adding Tests](#adding_tests)
 
-<div id='new_class'/>
+<a name='new_class'/>
 ## Adding a New Class
 The project is divided into modules. Any class that is specific to a certain module should be stored in that module's directory. Classes that need to be accessed by multiple modules should go in Core.
 
@@ -102,7 +102,7 @@ endif()
 And we're done.
 Now if you re-run cmake and re-build Foo should be built into the project.
 
-<div id='contributing_to_master'/>
+<a name='contributing_to_master'/>
 ## Contributing to Master Repository
 To get your code added to master you will, if you haven't done so already, need to fork the project. This can be done by going to the computer-vision page on GitHub and clicking the fork button in the top right.
 
@@ -128,13 +128,10 @@ git commit -m "Added class Foo"
 git push origin
 ```
 
-Note that it is recommended to add files individually rather than adding all at once with "git add -A ."
+Note that it is recommended to add files individually rather than adding all at once with `git add -A .`
 
 That way you ensure you only commit the files you intend to add.
-You can also see a list of all unstaged changes (changes that have yet to be added) using
-```bash
-git diff
-```
+You can also see a list of all unstaged changes (changes that have yet to be added) using `git diff`
 
 Once the code is pushed, go to Github to your fork's page and create a pull request by either going into the pull request menu and choosing "New Pull Request", or, if you have pushed code recently, a pop-up will appear on the main page prompting you to create a pull request.
 
@@ -147,6 +144,6 @@ git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
 git config apply.whitespace fix
 ```
 
-<div id='adding_tests'/>
+<a name='adding_tests'/>
 ## Adding Tests
 TODO:
