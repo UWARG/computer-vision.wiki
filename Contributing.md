@@ -58,7 +58,8 @@ File: modules/core/src/foo.cpp
 Foo::Foo(int baz) : baz(baz) { }
 
 int Foo::get_baz() {
-    // note that while documentation is not needed in source files comments greatly appreciated
+    // note that while documentation is not needed in source files 
+    //     comments are greatly appreciated
     return baz;
 }
 ```
@@ -94,3 +95,6 @@ endif()
 
 And we're done.
 Now if you re-run cmake and re-build Foo should be built into the project.
+
+## Adding Tests
+TODO:
