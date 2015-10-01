@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Adding a New Class](#new_class)
+2. [Contributing to Master Repository](#contributing_to_master)
+3. [Adding Tests](#adding_tests)
+
 ## Adding a New Class
 The project is divided into modules. Any class that is specific to a certain module should be stored in that module's directory. Classes that need to be accessed by multiple modules should go in Core.
 
@@ -96,5 +101,48 @@ endif()
 And we're done.
 Now if you re-run cmake and re-build Foo should be built into the project.
 
+## Contributing to Master Repository
+To get your code added to master you will, if you haven't done so already, need to fork the project. This can be done by going to the computer-vision page on GitHub and clicking the fork button in the top right.
+
+You then need to make your local code point your fork rather than master.
+```bash
+git remote set-url origin $FORK_URL
+```
+Where $FORK_URL is the clone link for your fork
+
+You will also want to set a new remote, called upstream, to reference the master repository so that you can pull changes.
+```bash
+git remote add upstream git@github.com:UWARG/computer-vision.git
+```
+or for https
+```bash
+git remote add upstream https://github.com/UWARG/computer-vision.git
+```
+
+Now, you can commit your code and push to the fork with
+```bash
+git add modules/core/src/foo.cpp modules/core/include/foo.h modules/core/CMakeLists.txt
+git commit -m "Added class Foo"
+git push origin
+```
+
+Note that it is recommended to add files individually rather than adding all at once with "git add -A ."
+
+That way you ensure you only commit the files you intend to add.
+You can also see a list of all unstaged changes (changes that have yet to be added) using
+```bash
+git diff
+```
+
+Once the code is pushed, go to Github to your fork's page and create a pull request by either going into the pull request menu and choosing "New Pull Request", or, if you have pushed code recently, a pop-up will appear on the main page prompting you to create a pull request.
+
+From the pull request page you can add comments to the pull request noting what you have changed, you can review the changed you have made to make sure you haven't included anything unnecessary and then you can submit the request.
+
+Please note that pull requests will be rejected if they contain extraneous changes.
+You can avoid a lot of issues by configuring git to ignore whitespace changes
+```bash
+git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
+git config apply.whitespace fix
+```
 ## Adding Tests
 TODO:
