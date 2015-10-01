@@ -3,6 +3,7 @@
 2. [Contributing to Master Repository](#contributing_to_master)
 3. [Adding Tests](#adding_tests)
 
+<div id='new_class'/>
 ## Adding a New Class
 The project is divided into modules. Any class that is specific to a certain module should be stored in that module's directory. Classes that need to be accessed by multiple modules should go in Core.
 
@@ -101,6 +102,7 @@ endif()
 And we're done.
 Now if you re-run cmake and re-build Foo should be built into the project.
 
+<div id='contributing_to_master'/>
 ## Contributing to Master Repository
 To get your code added to master you will, if you haven't done so already, need to fork the project. This can be done by going to the computer-vision page on GitHub and clicking the fork button in the top right.
 
@@ -144,5 +146,7 @@ You can avoid a lot of issues by configuring git to ignore whitespace changes
 git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
 git config apply.whitespace fix
 ```
+
+<div id='adding_tests'/>
 ## Adding Tests
 TODO:
