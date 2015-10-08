@@ -54,7 +54,7 @@ On Windows, see one of the following tutorials for more info on configuring PuTT
 
 `nano` Simple command line text editor, can open files with `nano FILE_NAME`
 
-(for a more complex editor that is better suited to programming, try `vim` or `emacs`. [here](http://www.tuxradar.com/content/emacs-tutorial-beginners) is an emacs tutorial and [here](http://vim.wikia.com/wiki/Tutorial) is a vim one. There is also this fun looking interactive vim tutorial [here](http://www.openvim.com/tutorial.html)
+(for a more complex editor that is better suited to programming, try `vim` or `emacs`. [here](http://www.tuxradar.com/content/emacs-tutorial-beginners) is an emacs tutorial and [here](http://vim.wikia.com/wiki/Tutorial) is a vim one. There is also this fun looking interactive vim tutorial [here](http://www.openvim.com/tutorial.html))
 
 You can also learn more about any of the commands by appending ` --help` to a command or by entering `man COMMAND`
 
