@@ -63,27 +63,27 @@ File: modules/core/include/foo.h
  */
 
 class Foo : public Bar {
-    public:
+public:
 
-        /**
-         * Constructor for foo
-         * 
-         * @param baz description of param baz immediately follows variable name
-         */
-        Foo(int baz);
+    /**
+     * Constructor for foo
+     * 
+     * @param baz description of param baz immediately follows variable name
+     */
+    Foo(int baz);
 
-        /**
-         * Getter for baz
-         * 
-         * @returns description of value returned
-         */
-        int get_baz();
+    /**
+     * Getter for baz
+     * 
+     * @returns description of value returned
+     */
+    int get_baz();
 
-    private:
-        /**
-         * Description of baz
-         */
-         int baz;
+private:
+    /**
+     * Description of baz
+     */
+     int baz;
 
 };
 
