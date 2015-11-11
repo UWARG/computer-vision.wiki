@@ -21,7 +21,7 @@ To connect to the WARG server you will need
 
 **User:**     User-name you set up on the WARG server
 
-**Host-name:**  (probably ssh.uwarg.com)
+**Host-name:** ip address of the WARG computer
 
 **Port:** 22 (The default port, you probably won't need to set this)
 
