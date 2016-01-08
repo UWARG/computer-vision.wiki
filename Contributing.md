@@ -1,8 +1,3 @@
-# Table of Contents
-1. [Adding a New Class](#new_class)
-2. [Contributing to Master Repository](#contributing_to_master)
-3. [Adding Tests](#adding_tests)
-
 <a name='new_class'/>
 ## Adding a New Class
 The project is divided into modules. Any class that is specific to a certain module should be stored in that module's directory. Classes that need to be accessed by multiple modules should go in Core.
@@ -175,7 +170,3 @@ You can avoid a lot of issues by configuring git to ignore whitespace changes
 git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
 git config apply.whitespace fix
 ```
-
-<a name='adding_tests'/>
-## Adding Tests
-TODO:
