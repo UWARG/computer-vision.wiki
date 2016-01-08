@@ -151,9 +151,9 @@ Your source file should be added to the arguments of the add_library function (i
 #### But what if bar is part of an external library?
 If you've forgotten what bar is already notice that it is an external class included in foo.h
 
-The first question to answer is whether or not the use of baz can be avoided. In particular it may provide functionality that is already available in one of the project's current dependencies. Unless it provides substantially improved functionality over what is already available it probably shouldn't be added to the project.
+The first question to answer is whether or not the use of bar can be avoided. In particular it may provide functionality that is already available in one of the project's current dependencies. Unless it provides substantially improved functionality over what is already available it probably shouldn't be added to the project.
 
-If you determine that baz is a necessary dependency, then it needs to be added to CMakeLists.txt as well. As long as it is only being used in one module, it can be defined in that module's CMakeLists.txt rather than the global CMakeLists.txt.
+If you determine that bar is a necessary dependency, then it needs to be added to CMakeLists.txt as well. As long as it is only being used in one module, it can be defined in that module's CMakeLists.txt rather than the global CMakeLists.txt.
 
 For simplicity we will assume bar.h is part of the package Bar
 
@@ -166,6 +166,8 @@ if(Bar_FOUND)
     add_library(Core ${Bar_LIBRARIES} src/foo.cpp src/frame.cpp src/pixel_target.cpp src/target.cpp)
 endif()
 ```
+
+You may want to research the library you've added online since many external libraries have additional configuration that needs to be added to the CMakeLists or unusual naming conventions for the package.
 
 And we're done.
 Now if you re-run cmake and re-build Foo should be built into the project.
