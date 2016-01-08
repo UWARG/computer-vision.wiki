@@ -165,7 +165,7 @@ Once the code is pushed, go to Github to your fork's page and create a pull requ
 From the pull request page you can add comments to the pull request noting what you have changed, you can review the changed you have made to make sure you haven't included anything unnecessary and then you can submit the request.
 
 Please note that pull requests will be rejected if they contain extraneous changes.
-You can avoid a lot of issues by configuring git to ignore whitespace changes
+You can avoid a lot of issues by configuring git to ignore point out whitespace issues in diffs and to fix when patching with:
 ```bash
 git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
 git config apply.whitespace fix
