@@ -12,7 +12,7 @@ function_name
 ClassName
 
 #### Indentation:  
-4 spaces
+4 spaces per level of indentation
 
 #### brackets:  
 ```c++
