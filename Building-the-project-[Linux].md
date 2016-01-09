@@ -9,6 +9,12 @@ Dependencies:
 git clone https://github.com/UWARG/computer-vision.git
 ```
 
+If you want to be able to submit changes you should fork the repository first and then clone your fork
+
+```bash 
+git clone https://github.com/YOUR_NAME_HERE/computer-vision.git
+```
+
 ### 3. Configure the project with CMake  
 It is recommended to build from a separate directory to keep the source tree clean
 ```bash 
