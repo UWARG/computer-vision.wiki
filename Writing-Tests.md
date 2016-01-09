@@ -29,7 +29,8 @@ protected:
 int main() {
     MyTest test("Example test");
     return test.do_test(new foo(), "foo", 1000); 
-    // runs test 1000 times to ensure that it runs long enough for time profiling to be accurate
+    // runs test 1000 times to ensure that it runs long enough 
+    //   so that time profiling to be accurate
 }
 ```
 
