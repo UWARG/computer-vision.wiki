@@ -147,6 +147,7 @@ or for https
 ```bash
 git remote add upstream https://github.com/UWARG/computer-vision.git
 ```
+this allows upstream changes to be fetched with `git fetch upstream` and merged into the current branch with `git merge upstream/branch_name`
 
 Now, you can commit your code and push to the fork with
 ```bash
