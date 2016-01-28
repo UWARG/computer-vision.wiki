@@ -6,8 +6,6 @@ Tests can be run by subclassing either the Test class or SimpleTest class (both 
 SimpleTest is a simplified partial implementation of Test meant for tests with boolean results.
 For more complicated testing (such as testing accuracy of object detection) you can use the Test class, which allows for tests with arbitrary results, however you do need to define a mean and deviation (for tests that might have variable results for the same input) calculation for your test results. 
 
-You also need to define operator<< for your test results so that the results can be recorded.
-
 #### Example
 file: modules/mymodule/test/test.cpp
 ```cpp
