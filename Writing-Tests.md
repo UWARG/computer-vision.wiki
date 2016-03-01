@@ -1,39 +1,31 @@
-Testing should be done in a directory inside the submodule called test, which should be included in the submodule's CMakeLists.txt via add_subdirectory and should have its own CMakeLists.txt.
+Testing should be done in a directory inside the submodule called test, which should be included in the module's CMakeLists.txt via add_subdirectory and should have its own CMakeLists.txt.
 
+Testing should be done using the boost test framework.
 
+Tutorials provided by boost are found [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/practical_usage_recommendations/tutorials.html).
 
-Tests can be run by subclassing either the Test class or SimpleTest class (both defined in core/test.h).
-SimpleTest is a simplified partial implementation of Test meant for tests with boolean results.
-For more complicated testing (such as testing accuracy of object detection) you can use the Test class, which allows for tests with arbitrary results, however you do need to define a mean and deviation (for tests that might have variable results for the same input) calculation for your test results. 
+API Reference detailing available [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/utf_reference.html)
+
+To test code it should be run inside the BOOST_AUTO_TEST_CASE and use the boost test macros to 
+
 
 #### Example
 file: modules/mymodule/test/test.cpp
 ```cpp
-#include "test.h"
-#include "foo.h" // declares type foo
+#define BOOST_TEST_DYN_LINK
+#define BOOST_TEST_MODULE TestSuiteName
+#include <boost/test/unit_test.hpp>
+#include "foo.h" // declares type foo, header is in the core module
 
-class MyTest : public SimpleTest<foo &> {
-public:
-    MyTest(string desc): Test(desc) { }
-
-protected:
-    bool test(foo & arg) {
-        bool result = false;
-        // Do test here
-        return result;
-    }
-};
-
-int main() {
-    MyTest test("Example test");
-    return test.do_test(new foo(), "foo", 1000); 
-    // runs test 1000 times to ensure that it runs long enough 
-    //   so that time profiling is accurate
+BOOST_AUTO_TEST_CASE(TestName) {
+    foo bar;
+    BOOST_CHECK(foo.baz());
 }
 ```
 
 file: modules/mymodule/test/CMakeLists.txt
 ```cmake
+include_directories(${Core_INCLUDE_DIR})
 add_executable(mytest test.cpp)
 target_link_libraries(mytest Core)
 
