@@ -6,8 +6,13 @@ Tutorials provided by boost are found [here](http://www.boost.org/doc/libs/1_60_
 
 API Reference detailing available [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/utf_reference.html)
 
-To test code it should be run inside the BOOST_AUTO_TEST_CASE and use the boost test macros to 
-
+To test code it should be run inside the BOOST_AUTO_TEST_CASE and use the boost test macros to verify sanity and results.
+Some available macros include
+```cpp
+BOOST_WARN(predicate); // produces a warning if predicate is false, does not cause failures
+BOOST_CHECK(predicate); // produces a failure if predicate is false, but continues testing
+BOOST_REQUIRE(predicate); // produces a failure if predicate is false and aborts test suite.
+```
 
 #### Example
 file: modules/mymodule/test/test.cpp
