@@ -1,4 +1,20 @@
 Testing should be done in a directory inside the submodule called test, which should be included in the module's CMakeLists.txt via add_subdirectory and should have its own CMakeLists.txt.
+Furthermore, large test files should be stored in the global computer-vision/testdata directory so that they can be shared between multiple tests.
+That is, test directories should have the following structure
+```
+|-- computer-vision
+    |-- modules
+        |-- MODULE_NAME
+            |-- include
+            |-- src
+            |-- test
+                |-- CMakeLists.txt
+                |-- foo_test.cpp
+                |-- bar_test.cpp
+            |-- CMakeLists.txt
+    |-- testdata
+        |-- image.jpg
+```
 
 Testing should be done using the boost test framework.
 
