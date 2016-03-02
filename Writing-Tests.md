@@ -20,7 +20,7 @@ Testing should be done using the boost test framework.
 
 Tutorials provided by boost are found [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/practical_usage_recommendations/tutorials.html).
 
-API Reference detailing available [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/utf_reference.html)
+API Reference available [here](http://www.boost.org/doc/libs/1_60_0/libs/test/doc/html/boost_test/utf_reference.html)
 
 To test code it should be run inside the BOOST_AUTO_TEST_CASE and use the boost test macros to verify sanity and results.
 Some available macros include
