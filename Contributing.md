@@ -168,6 +168,6 @@ From the pull request page you can add comments to the pull request noting what 
 Please note that pull requests will be rejected if they contain extraneous changes.
 You can avoid a lot of issues by configuring git to ignore point out whitespace issues in diffs and to fix when patching with:
 ```bash
-git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab
+git config core.whitespace trailing-space,space-before-tab
 git config apply.whitespace fix
 ```
