@@ -70,10 +70,13 @@ The corresponding source file which contains the definitions for the class Foo i
 
 File: modules/core/src/foo.cpp
 ```c++
-/* 
- *   This file is part of WARG's computer-vision
+/**
+ * @file foo.cpp
+ * @author WARG
  *
- *  Copyright (c) 2015-2016, Waterloo Aerial Robotics Group (WARG)
+ * @section LICENSE
+ *
+ *  Copyright (c) 2015, Waterloo Aerial Robotics Group (WARG)
  *  All rights reserved.
  *
  *  This software is licensed under a modified version of the BSD 3 clause license 
